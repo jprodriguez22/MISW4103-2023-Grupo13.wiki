@@ -12,7 +12,7 @@
 | 10 | Cambiar tema visual del blog        | Cambiar el tema visual del blog   y validar el funcionamiento de la página en diferentes vistas | Julian Mora          |
 | 11 | Cambiar visualización de un post    | Cambiar el estado de un post   publicado a borrador y validar que no aparece en el blog         | Juan Pablo Lora      |
 | 12 | Crear página                        | Crear una nueva página y   probarla poniendo la ruta en el URL                                  | Juan Pablo Lora      |
-| 13 | Cambiar navegación de la página     | Agregar una página al navbar del   blog y acceder a ella a través de este                       | Juan Pablo Rodriguez |
+| 13 | Cambiar navegación de la página     | Crear una página, agregarla al navbar del blog y acceder a ella a través de este                       | Juan Pablo Rodriguez |
 | 14 | Editar perfil                       | Editar la contraseña del usuario   loggeado y probar el inicio de sesión                        | Julian Mora          |
 | 15 | Crear nota descriptiva              | Agregar una nota descriptiva a   un miembro y validar los cambios                               | Juan Pablo Rodriguez |
 | 16 | Borrar página                       | Eliminar una página e ingresar a   su enlace en el navbar y en la URL                           | Juan Pablo Rodriguez |
