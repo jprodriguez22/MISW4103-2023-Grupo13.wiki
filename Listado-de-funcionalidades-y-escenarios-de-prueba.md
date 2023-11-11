@@ -4,7 +4,7 @@
 | 2  | Editar post                         | Como usuario, creo un post, lo publico, navego hacia el escribiendo su URL, lo edito, lo actualizo y navego hacia el escribiendo su URL                                         | Jose Garcia          |
 | 3  | Borrar post                         | Como usuario, creo un post, lo publico, navego hacia el escribiendo su URL, lo elimino y visualizo listado                                        | Jose Garcia          |
 | 4  | Crear miembro                       | Como usuario, creo un miembro y navego hacia el escribiendo su URL                | Jose Garcia          |
-| 5  | Crear usuario                       | Como usuario, creo un miembro y valido el incremento                                                | Jose Garcia          |
+| 5  | Crear miembro                       | Como usuario, creo un miembro y valido el incremento                                                | Jose Garcia          |
 | 6  | Crear usuario, crear y asignar tags | Crear 6 nuevos usuarios, asignar   un tag a cada uno y filtrar por el tag                       | Juan Pablo Lora      |
 | 7  | Editar miembro                      | Cambiar el correo de un miembro   y visualizar los cambios                                      | Julian Mora          |
 | 8  | Crear y asignar tags                | Crear un tag, asignarlo a varios   post y filtrar por tag                                       | Juan Pablo Lora      |
