@@ -3,7 +3,7 @@
 | 1  | Crear post                          | Como usuario, creo un post, lo publico y navego hacia el escribiendo su URL                                         | Jose Garcia          |
 | 2  | Editar post                         | Como usuario, creo un post, lo publico, navego hacia el escribiendo su URL, lo edito y navego hacia el escribiendo su URL                                         | Jose Garcia          |
 | 3  | Borrar post                         | Como usuario, creo un post, lo publico, navego hacia el escribiendo su URL, lo elimino y visualizo listado                                        | Jose Garcia          |
-| 4  | Crear miembro                       | Crear un miembro con nombre y   correo duplicado y validar el estado del sistema                | Jose Garcia          |
+| 4  | Crear miembro                       | Como usuario, creo un miembro y navego hacia el escribiendo su URL                | Jose Garcia          |
 | 5  | Crear usuario                       | Crear un nuevo usuario y validar   el incremento                                                | Jose Garcia          |
 | 6  | Crear usuario, crear y asignar tags | Crear 6 nuevos usuarios, asignar   un tag a cada uno y filtrar por el tag                       | Juan Pablo Lora      |
 | 7  | Editar miembro                      | Cambiar el correo de un miembro   y visualizar los cambios                                      | Julian Mora          |
