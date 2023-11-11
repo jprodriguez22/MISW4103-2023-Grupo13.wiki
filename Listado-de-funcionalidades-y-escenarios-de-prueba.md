@@ -1,7 +1,7 @@
 | ID | Funcionalidad                       | Escenario de prueba                                                                             | Responsable          |
 |----|-------------------------------------|-------------------------------------------------------------------------------------------------|----------------------|
 | 1  | Crear post                          | Como usuario, creo un post, lo publico y navego hacia el escribiendo su URL                                         | Jose Garcia          |
-| 2  | Editar post                         | Como usuario, creo un post, lo publico, navego hacia el escribiendo su URL, lo edito y navego hacia el escribiendo su URL                                         | Jose Garcia          |
+| 2  | Editar post                         | Como usuario, creo un post, lo publico, navego hacia el escribiendo su URL, lo edito, lo actualizo y navego hacia el escribiendo su URL                                         | Jose Garcia          |
 | 3  | Borrar post                         | Como usuario, creo un post, lo publico, navego hacia el escribiendo su URL, lo elimino y visualizo listado                                        | Jose Garcia          |
 | 4  | Crear miembro                       | Como usuario, creo un miembro y navego hacia el escribiendo su URL                | Jose Garcia          |
 | 5  | Crear usuario                       | Crear un nuevo usuario y validar   el incremento                                                | Jose Garcia          |
