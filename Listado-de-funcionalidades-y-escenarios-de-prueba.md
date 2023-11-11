@@ -1,8 +1,8 @@
 | ID | Funcionalidad                       | Escenario de prueba                                                                             | Responsable          |
 |----|-------------------------------------|-------------------------------------------------------------------------------------------------|----------------------|
-| 1  | Crear post                          | Crear un nuevo post y validar su   contenido en el blog                                         | Jose Garcia          |
-| 2  | Editar post                         | Editar una publicación y validar   el cambio en el blog                                         | Jose Garcia          |
-| 3  | Borrar post                         | Borrar una publicación y validar   el cambio en la lista                                        | Jose Garcia          |
+| 1  | Crear post                          | Crear un post y validar su   contenido en el blog                                         | Jose Garcia          |
+| 2  | Editar post                         | Editar un post y validar el cambio en el blog                                         | Jose Garcia          |
+| 3  | Borrar post                         | Borrar un post y validar el cambio en la lista                                        | Jose Garcia          |
 | 4  | Crear miembro                       | Crear un miembro con nombre y   correo duplicado y validar el estado del sistema                | Jose Garcia          |
 | 5  | Crear usuario                       | Crear un nuevo usuario y validar   el incremento                                                | Jose Garcia          |
 | 6  | Crear usuario, crear y asignar tags | Crear 6 nuevos usuarios, asignar   un tag a cada uno y filtrar por el tag                       | Juan Pablo Lora      |
