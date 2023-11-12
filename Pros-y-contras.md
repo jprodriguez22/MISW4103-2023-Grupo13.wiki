@@ -24,7 +24,7 @@
   </tr>
   <tr>
     <td class="tg-ux68">Contras</td>
-    <td class="tg-0pky">* Cypress&nbsp;&nbsp;permite la integración completa de POM debido a su filosofía, de manera que no es posible separar completamente la semántica y la lógica de la prueba<br><br>* La función de escritura de funciones especiales es limitada. Por ejemplo,&nbsp;&nbsp;es posible usar tab sin instalar un&nbsp;&nbsp;externo<br><br>* La integración de librerías como Faker de forma directa no es posible, por lo que toca recurrir a Lodash para generar texto automático<br><br>* La instalación de plugins requiere de la manipulación de diferentes archivos</td>
+    <td class="tg-0pky">* Cypress&nbsp;&nbsp;permite la integración completa de POM debido a su filosofía, de manera que no es posible separar completamente la semántica y la lógica de la prueba<br><br>* La función de escritura de funciones especiales es limitada. Por ejemplo,&nbsp;&nbsp;es posible usar tab sin instalar un&nbsp;&nbsp;externo<br><br>* La integración de librerías como Faker de forma directa no es posible, por lo que toca recurrir a Lodash para generar texto automático<br><br>* La instalación de plugins requiere de la manipulación de diferentes archivos<br><br>* No permite usar selectores construidos con xPath</td>
   </tr>
 </tbody>
 </table>
