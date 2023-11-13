@@ -16,7 +16,7 @@
 | 14 | Editar perfil                       | Editar la contraseña del usuario   loggeado y probar el inicio de sesión                        | Julian Mora          |
 | 15 | Crear nota descriptiva              | Agregar una nota descriptiva a   un miembro y validar los cambios                               | Juan Pablo Lora |
 | 16 | Borrar página                       | Eliminar una página e ingresar a   su enlace ya configurado en el navbar                           | Juan Pablo Rodriguez |
-| 17 | Crear post                          | Crear 10 nuevos posts, cada uno   con contenedor diferente, y validar su creación en el blog    | Juan Pablo Rodriguez |
+| 17 | Cambiar el título de la página                          | Modificar el título de la página por 3 nombres aleatorios y validar su cambio en la página de inicio    | Juan Pablo Rodriguez |
 | 18 | Borrar miembro                      | Borrar un miembro de la   plataforma y validar el cambio de miembros en el listado              | Julian Mora          |
 | 19 | Editar miembro                      | Editar un miembro creado en la   plataforma y validar el cambio de sus datos personales         | Julian Mora          |
 | 20 | Crear anuncios                      | Publicar un nuevo anuncio global   en la página, visualizarlo y cerrarlo                        | Juan Pablo Rodriguez |
