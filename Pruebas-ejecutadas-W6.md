@@ -1,12 +1,12 @@
 | ID | Funcionalidad                       | Descripción de la prueba                                                          | Programador |
 |----|-------------------------------------|-------------------------------------------------------------------------------------------------|----------------------|
-| 1  | Crear post | Como usuario, creo un post, lo publico y navego hacia el escribiendo su URL | Jose Garcia |
-| 2  | Editar post | Como usuario, creo un post, lo publico, navego hacia el escribiendo su URL, lo edito, lo actualizo y navego hacia el escribiendo su URL | Jose Garcia |
-| 3  | Borrar post | Como usuario, creo un post, lo publico, navego hacia el escribiendo su URL, lo elimino y visualizo listado | Jose Garcia |
-| 12 | Crear página | Crear una nueva página y   probarla poniendo la ruta en el URL | Jose Garcia |
-| 13 | Cambiar navegación de la página | Crear una página, agregarla al navbar del blog y acceder a ella a través de este | Jose Garcia |
-| 14 | Editar perfil | Editar la contraseña del usuario   loggeado y probar el inicio de sesión | Julian Mora |
-| 16 | Borrar página | Eliminar una página e ingresar a   su enlace ya configurado en el navbar | Julian Mora |
-| 17 | Cambiar el título de la página | Modificar el título de la página por 3 nombres aleatorios y validar su cambio en la página de inicio | Julian Mora |
-| 21 | Adicionar biografía al perfil | Editar un miembro creado en la   plataforma y validar el cambio de sus datos personales | Julian Mora |
-| 22 | Borrar todo el contenido de la página | Publicar un nuevo anuncio global   en la página, visualizarlo y cerrarlo | Julian Mora |
+| 1  | Crear post | 1. Acceder a la página web<br>2. Ir a la pestaña de posts<br>3. Crear un nuevo post<br>4. Navegar hacia él usando su URL | Jose Garcia |
+| 2  | Editar post | 1. Acceder a la página web<br>2. Ir a la pestaña de posts<br>3. Crear un nuevo post<br>4. Navegar hacia él usando su URL<br>5. Editar el post creado previamente y publicar los cambios<br>6. Navego hacia el post modificado usando su URL | Jose Garcia |
+| 3  | Borrar post | 1. Acceder a la página web<br>2. Ir a la pestaña de posts<br>3. Crear un nuevo post<br>4. Navegar hacia él usando su URL<br>5. Entrar nuevamente al dashboard a la pestaña de posts<br>6. Eliminar el post creado previamente | Jose Garcia |
+| 12 | Crear página | 1. Acceder a la página web<br>2. Ir a la pestaña de páginas<br>3. Crear una nueva página<br>4. Navegar hacia ella usando su URL | Jose Garcia |
+| 13 | Cambiar navegación de la página | 1. Acceder a la página web<br>2. Ir a la pestaña de páginas<br>3. Crear una nueva página<br>4. Navegar hacia ella usando su URL<br>5. Ir a configuraciones de navegación<br>6. Agregar la nueva página en el navbar<br>7. Ir a la página principal y acceder por el enlace en el navbar | Jose Garcia |
+| 14 | Editar perfil | 1. Acceder a la página web<br>2. Cambiar la contraseña del perfil por una nueva<br>3. Ingresar a la página con la nueva contraseña<br>4. Cambiar la contraseña del perfil por la contraseña antigua | Julian Mora |
+| 16 | Borrar página | 1. Acceder a la página web<br>2. Ir a la pestaña de páginas<br>3. Crear una nueva página<br>4. Navegar hacia ella usando su URL<br>5. Ir nuevamente a la pestaña de páginas<br>6. Borrar la página anteriormente creada<br> | Julian Mora |
+| 17 | Cambiar el título de la página | 1. Acceder a la página web<br>2. Ingresar a configuraciones<br>3. Modificar el título de la página web<br>4. Validar los cambios en la página principal del blog | Julian Mora |
+| 21 | Adicionar biografía al perfil | 1. Acceder a la página web<br>2. Ingresar al perfil del usuario<br>3. Agregar una nueva biografía aleatoria en el perfil | Julian Mora |
+| 22 | Borrar todo el contenido de la página | 1. Acceder a la página web<br>2. Ir a las configuraciones de la página<br>3. Navegar hacia la opción de labs<br>4. Eliminar el contenido de la página | Julian Mora |
