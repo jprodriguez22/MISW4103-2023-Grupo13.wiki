@@ -25,12 +25,15 @@
   <tr>
     <td class="tg-9wq8" rowspan="2"><img src="https://garris.github.io/BackstopJS/assets/lemurFace.png" width="300"></td>
     <td class="tg-ux68">Pros</td>
-    <td class="tg-0pky">* <br><br>
+    <td class="tg-0pky">* Cuenta con integración directa con Playwright, haciendo que no sea necesaria la ejecución de pruebas separadas<br><br> 
+* Tiene la capacidad de entregar un reporte html que muestra las imagenes en ambas versiones y la comparación de manera integral<br><br>
+* El reporte HTML automáticamente muestra si la prueba de regresión pasa o no, según los parámetros de configuración escogidos<br><br>
+* Tiene funciones avanzadas integradas como la importación de cookies para construir escenarios de prueba específicos
     </td>
   </tr>
   <tr>
     <td class="tg-ux68">Contras</td>
-    <td class="tg-0pky">* <br><br>
+    <td class="tg-0pky">* Debido a su estructura de pruebas por medio de archivos de configuración, Backstop tiene una curva de aprendizaje más alta con respecto a Resemble<br><br>* Solo permite la ejecución de pruebas en Chrome<br><br>Aunque tiene integración con playwright, no cuenta con integración en otras librerías de prueba E2E, haciendo su implementación más compleja
     </td>
   </tr>
 </tbody>
