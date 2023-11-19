@@ -4,3 +4,7 @@
 [Listado de funcionalidades y escenarios de prueba](Listado-de-funcionalidades-y-escenarios-de-prueba)
 
 [Pros y contras](Pros-y-contras)
+
+### Semana 6
+[Instrucciones ejecución W6](Instrucciones-ejecución-W6)
+[Pros y contras VRT tools](Pros-y-contras-VRT-Tools)
