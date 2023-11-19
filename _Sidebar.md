@@ -8,4 +8,5 @@
 ### Semana 6
 [Instrucciones ejecución W6](Instrucciones-ejecución-W6)
 
+
 [Pros y contras VRT tools](Pros-y-contras-VRT-Tools)
