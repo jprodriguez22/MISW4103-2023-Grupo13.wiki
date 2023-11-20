@@ -6,6 +6,9 @@
 [Pros y contras](Pros-y-contras)
 
 ### Semana 6
+[Estrategia automatización scripts](Estrategia-automatización-scripts)
+
+
 [Instrucciones ejecución W6](Instrucciones-ejecución-W6)
 
 
