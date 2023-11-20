@@ -16,3 +16,5 @@
 
 
 [Pruebas ejecutadas W6](Pruebas-ejecutadas-W6)
+
+[Video](Video)
