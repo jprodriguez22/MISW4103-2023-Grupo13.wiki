@@ -18,3 +18,6 @@
 [Pruebas ejecutadas W6](Pruebas-ejecutadas-W6)
 
 [Video](Video)
+
+### Semana 7
+[Estategias de generación de datos](Estrategias-de-generación-de-datos)
