@@ -20,4 +20,4 @@
 [Video](Video)
 
 ### Semana 7
-[Estategias de generación de datos](Estrategias-de-generación-de-datos)
+[Estategias con generación de datos](Estrategias-con-generación-de-datos)
