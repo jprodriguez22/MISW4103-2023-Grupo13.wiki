@@ -1,6 +1,8 @@
 # Consideraciones
 En la ejecución de Las pruebas automatizadas con datos aleatorios se realizó la construcción de 120 escenarios de prueba, 60 construidos en Kraken y 60 construidos en Cypress, a partir de las funcionalidades que se han trabajado a lo largo del proyecto. La lista de funcionalidades pueden ser consultadas en el siguiente archivo de excel: 
 
+[Archivo de Excel remoto](https://uniandes-my.sharepoint.com/:x:/g/personal/jp_rodriguez22_uniandes_edu_co/EetYi3PCqFdKvpZD8D_ge-QBmsHKpZmvAHcDM-Sfqg-y3Q?e=5SHwbA)
+
 # Generación aleatoria
 La generación aleatoria de datos corresponde a las 40 pruebas construidas originalmente. Estos códigos se construyeron como pruebas positivas para garantizar el funcionamiento de las funcionalidades descritas en semanas anteriores. La estrategia de generación consistió en hacer uso de la integración de Kraken con Faker, empleando cadenas de texto en Gherkin que luego se integraban al conjunto de steps de la aplicación gracias a la implementación de Cucumber. Un ejemplo es el siguiente:
 
