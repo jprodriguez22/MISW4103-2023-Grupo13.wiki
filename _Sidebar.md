@@ -21,4 +21,5 @@
 
 ### Semana 7
 [Estrategias con generación de datos](Estrategias-con-generación-de-datos)
+
 [Instrucciones ejecución](Instrucciones-ejecución)
