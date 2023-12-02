@@ -20,7 +20,13 @@
   </tr>
   <tr>
     <td class="tg-ux68">Contras</td>
-    <td class="tg-0pky">* El último commit de Kraken, a día de hoy, fue el 7 de abril de 2022. Esto provoca que Kraken tenga interacciones extrañas con librerías más actualizadas y la versión más reciente de Node.JS<br><br>* Debido a su desactualización, no es posible ejecutar una secuencia de features sin usar un script externo que haga las pruebas. Esta funcionalidad está integrada en Kraken, sin embargo, no funciona con la versión 16 de Node.JS<br><br>* La construcción de las pruebas lógicas tiene una curva de aprendizaje más alta ya que se tiene que realizar en 2 lenguajes diferentes (Gherkin para los features, Javascript para la lógica y POM)</td>
+    <td class="tg-0pky">* La herramienta de Kraken no cuenta con funcionalidades para generar informes detallados de los resultados arrojados por las pruebas ejecutadas. Este impedimento, dificulta la identificación de errores.
+<br /><br />
+* La herramienta de Kraken puede presentar dificultades al ejecutarse en ambientes Windows, ya que no todos los features se pueden ejecutar correctamente o incluso puede requerir una ejecución manual de cada uno.
+<br /><br />
+* La herramienta de Kraken en su documentación tiene falencias, ya que no cuenta con una gran cantidad de ejemplos prácticos y detalles en los pasos de instalación.
+<br /><br />
+* La herramienta de Kraken es compleja en su instalación debido a la necesidad de configurar el Android SDK, definir variables de entorno y en en sistemas Windows requerire pasos adicionales. </td>
   </tr>
   <tr>
     <th class="tg-lnkr" colspan="3"><strong>Cypress</strong></th>
