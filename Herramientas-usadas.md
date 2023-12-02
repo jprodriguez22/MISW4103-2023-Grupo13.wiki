@@ -8,13 +8,15 @@
   <tr>
     <td class="tg-9wq8" rowspan="2"><img src="https://raw.githubusercontent.com/TheSoftwareDesignLab/Kraken/master/reporter/assets/images/kraken.png" alt="Image" height="250"></td>
     <td class="tg-ux68">Pros</td>
-    <td class="tg-0pky">La herramienta de Kraken está construida de tal modo que pueda escalar y ser compatible con múltiples plataformas. Adicionalmente, puede adaptarse a ambientes tecnológicos distintos, permitiendo la realización de pruebas en variados contextos.
-
-La herramienta de Kraken implementa un protocolo de señalización que facilita la coordinación óptima de la comunicación entre múltiples dispositivos. Esta estrategia es primordiall para validar escenarios complejos que involucran la interacción y colaboración .
-
-La herramienta de Kraken se desempeña con un enfoque de caja negra, lo cual vislumbra la no necesidad de acceder al código fuente de la aplicación que se requiere probar. Con lo cual se obtiene flexibilidad e independencia del acceso al código.
-
-La herramienta de Kraken trabaja en ambientes que gestionan comunicaciones entre usuarios, versiones diferentes de una aplicación. Adicionalmente, permite la verificación de todas las posibles interacciones.</td>
+    <td class="tg-0pky">* La herramienta de Kraken está construida de tal modo que pueda escalar y ser compatible con múltiples plataformas. Adicionalmente, puede adaptarse a ambientes tecnológicos distintos, permitiendo la realización de pruebas en variados contextos.
+<br />
+*La herramienta de Kraken implementa un protocolo de señalización que facilita la coordinación óptima de la comunicación entre múltiples dispositivos. 
+<br />
+* Esta estrategia es primordiall para validar escenarios complejos que involucran la interacción y colaboración .
+<br />
+* La herramienta de Kraken se desempeña con un enfoque de caja negra, lo cual vislumbra la no necesidad de acceder al código fuente de la aplicación que se requiere probar. Con lo cual se obtiene flexibilidad e independencia del acceso al código.
+<br />
+*La herramienta de Kraken trabaja en ambientes que gestionan comunicaciones entre usuarios, versiones diferentes de una aplicación. Adicionalmente, permite la verificación de todas las posibles interacciones.</td>
   </tr>
   <tr>
     <td class="tg-ux68">Contras</td>
