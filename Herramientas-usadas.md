@@ -8,7 +8,13 @@
   <tr>
     <td class="tg-9wq8" rowspan="2"><img src="https://raw.githubusercontent.com/TheSoftwareDesignLab/Kraken/master/reporter/assets/images/kraken.png" alt="Image" height="250"></td>
     <td class="tg-ux68">Pros</td>
-    <td class="tg-0pky">* Al estar integrado con , permite crear pruebas por medio del lenguaje Gherkin, que sirven como la base para la construcción de la lógica de las pruebas, haciendo más orgánica la filosofía de TDD<br><br>* Por su integración con WebdriverIO, Kraken permite ejecutar pruebas con comandos por teclado como tab, enter, escape, entre otros; y la selección compuesta de atributos en distintos elementos<br><br>* Probablemente la ventaja más poderosa de Kraken es la posibilidad de ejecutar pruebas en paralelo en diferentes navegadores y dispositivos que se pueden comunicar entre sí<br><br>* Genera reportes automáticos e interactivos en formato .html que muestran el paso a paso de la prueba<br><br>* Debido a la forma en la que opera, es compatible con prácticamente cualquier librería que simplifique la escritura de la lógica de las pruebas<br><br>* Tiene una integración orgánica con Faker para textos simples, sin embargo, también permite la importación de Faker para escritura compleja como Lorems, fechas o imágenes</td>
+    <td class="tg-0pky">La herramienta de Kraken está construida de tal modo que pueda escalar y ser compatible con múltiples plataformas. Adicionalmente, puede adaptarse a ambientes tecnológicos distintos, permitiendo la realización de pruebas en variados contextos.
+
+La herramienta de Kraken implementa un protocolo de señalización que facilita la coordinación óptima de la comunicación entre múltiples dispositivos. Esta estrategia es primordiall para validar escenarios complejos que involucran la interacción y colaboración .
+
+La herramienta de Kraken se desempeña con un enfoque de caja negra, lo cual vislumbra la no necesidad de acceder al código fuente de la aplicación que se requiere probar. Con lo cual se obtiene flexibilidad e independencia del acceso al código.
+
+La herramienta de Kraken trabaja en ambientes que gestionan comunicaciones entre usuarios, versiones diferentes de una aplicación. Adicionalmente, permite la verificación de todas las posibles interacciones.</td>
   </tr>
   <tr>
     <td class="tg-ux68">Contras</td>
