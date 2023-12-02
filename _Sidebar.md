@@ -23,3 +23,6 @@
 [Estrategias con generación de datos](Estrategias-con-generación-de-datos)
 
 [Instrucciones ejecución](Instrucciones-ejecución)
+
+### Semana 8
+[Herramientas utilizadas](GhostRIP)
