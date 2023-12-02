@@ -50,7 +50,7 @@
 <br /><br />
 * La herramienta de Cypress presenta problemas de rendimiento y/o estabilidad en aplicaciones de gran envergadura.
 <br /><br />
-* La herramienta de Cypress no es open source. Lo que genera alguna limitaciones en acceso a la información2.</td>
+* La herramienta de Cypress no es open source. Lo que genera alguna limitaciones en acceso a la información.</td>
   </tr>
 </tbody>
 </table>
