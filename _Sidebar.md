@@ -25,4 +25,4 @@
 [Instrucciones ejecución](Instrucciones-ejecución)
 
 ### Semana 8
-[Herramientas utilizadas](GhostRIP)
+[GhostRIP](GhostRIP)
