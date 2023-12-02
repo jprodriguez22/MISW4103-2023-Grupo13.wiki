@@ -34,11 +34,23 @@
   <tr>
     <td class="tg-9wq8" rowspan="2"><img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_10f53e90961b98df0191922f13efd135/cypress.png" width="300"></td>
     <td class="tg-ux68">Pros</td>
-    <td class="tg-0pky">* Es una librería moderna con una comunidad grande, por lo que tiene ejemplos claros y diferentes casos documentados<br><br>* Permite la generación de imágenes a demanda en la prueba y de  de cada prueba<br><br>* Reduce significativamente la curva de aprendizaje al simplificar y unificar las funciones utilizadas en el lenguaje de la librería<br><br>* Permite la programación de pruebas comunes a diferentes casos de validación. Por ejemplo, hacer que el login se haga siempre antes de una ejecución<br><br>* Cuenta con funciones y atributos que simplifican la selección de elementos en páginas ya que cuenta con recursión integrada y filtros, al estilo de un query</td>
+    <td class="tg-0pky">* La herramienta de Cypress establece una configuración fácil, sin requerir de instalación de controladores adicionales. Es importante resaltar, que la configuración es la misma para todos los sistemas operativos.
+<br /><br />
+* La herramienta de Cypress cuenta con una API sencilla e intuitiva de usar, la cual facilita la elaboración de pruebas y el mantenimiento de las mismas.
+<br /><br />
+* La herramienta de Cypress incluye funcionalidades de captura de pantalla en caso de fallo, lo que facilita la identificación y resolución de fallos encontrados.
+<br /><br />
+* La herramienta de Cypress al ejecutarse directamente en el explorador es muy intuitivo. Adicionalmente, el set de pruebas elaboradas pueden ser ejecutadas en modo headless lo que hace que la ejecución sea más rapida.</td>
   </tr>
   <tr>
     <td class="tg-ux68">Contras</td>
-    <td class="tg-0pky">* Cypress&nbsp;&nbsp;permite la integración completa de POM debido a su filosofía, de manera que no es posible separar completamente la semántica y la lógica de la prueba<br><br>* La función de escritura de funciones especiales es limitada. Por ejemplo,&nbsp;&nbsp;es posible usar tab sin instalar un&nbsp;&nbsp;externo<br><br>* La integración de librerías como Faker de forma directa no es posible, por lo que toca recurrir a Lodash para generar texto automático<br><br>* La instalación de plugins requiere de la manipulación de diferentes archivos<br><br>* No permite seleccionar elementos usando la ruta xPath</td>
+    <td class="tg-0pky">* La herramienta de Cypress presenta falencias con algunas herramientas de integración continua.
+<br /><br />
+* La herramienta de Cypress no es compatible con versiones antiguas de navegadores, lo que podría ser un problema si se requiere probar en ambientes con tecnologias antiguas.
+<br /><br />
+* La herramienta de Cypress presenta problemas de rendimiento y/o estabilidad en aplicaciones de gran envergadura.
+<br /><br />
+* La herramienta de Cypress no es open source. Lo que genera alguna limitaciones en acceso a la información2.</td>
   </tr>
 </tbody>
 </table>
