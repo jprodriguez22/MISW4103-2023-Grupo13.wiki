@@ -29,5 +29,6 @@
 
 [Herramientas usadas](Herramientas-usadas)
 
-
 [Inventario de Pruebas Exploratorias](https://github.com/jprodriguez22/MISW4103-2023-Grupo13/wiki/Inventario-de-Pruebas-Exploratorias)
+
+[Enlace del video](https://www.youtube.com/watch?v=9OBiIf3lKuo)
