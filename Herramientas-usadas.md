@@ -58,7 +58,7 @@
     <th class="tg-lnkr" colspan="3"><strong>GhostRIP</strong></th>
   </tr>
   <tr>
-    <td class="tg-9wq8" rowspan="2"><img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_10f53e90961b98df0191922f13efd135/cypress.png" width="300"></td>
+    <td class="tg-9wq8" rowspan="2"><img src="https://github.com/jprodriguez22/MISW4103-2023-Grupo13/blob/main/GhostRip/GhostRIP_Logo.png" width="185"></td>
     <td class="tg-ux68">Pros</td>
     <td class="tg-0pky">* Es una herramienta construida por nosotros, por lo que es completamente personalizable y con un potencial gigante para cubrir las necesidades de las pruebas
 <br /><br />
