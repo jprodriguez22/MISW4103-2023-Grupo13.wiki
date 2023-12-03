@@ -54,3 +54,27 @@
   </tr>
 </tbody>
 </table>
+<table>
+    <th class="tg-lnkr" colspan="3"><strong>GhostRIP</strong></th>
+  </tr>
+  <tr>
+    <td class="tg-9wq8" rowspan="2"><img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_10f53e90961b98df0191922f13efd135/cypress.png" width="300"></td>
+    <td class="tg-ux68">Pros</td>
+    <td class="tg-0pky">* Es una herramienta construida por nosotros, por lo que es completamente personalizable y con un potencial gigante para cubrir las necesidades de las pruebas
+<br /><br />
+* Está construida completamente en WebDriverIO, por lo que solo requiere conocer una sola librería para programar cualquier funcionalidad nueva
+<br /><br />
+* Entrega una visual muy rápida del estado del sistema y con una ejecución sencilla
+<br /><br />
+* Está diseñada específicamente para Ghost </td>
+  </tr>
+  <tr>
+    <td class="tg-ux68">Contras</td>
+    <td class="tg-0pky">* Está construida desde el principio, por lo que requiere de mucha organización para mantener la facilidad de modificación y latencia de la herramienta
+<br /><br />
+* No es compatible con versiones más nuevas de Node.JS
+<br /><br />
+* Al momento, solo tiene la funcionalidad de ripping, sin reporte</td>
+  </tr>
+</tbody>
+</table>
