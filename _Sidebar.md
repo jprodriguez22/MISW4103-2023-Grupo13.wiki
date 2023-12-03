@@ -28,3 +28,6 @@
 [GhostRIP](GhostRIP)
 
 [Herramientas usadas](Herramientas-usadas)
+
+
+[Inventario de Pruebas Exploratorias](https://github.com/jprodriguez22/MISW4103-2023-Grupo13/wiki/Inventario-de-Pruebas-Exploratorias)
